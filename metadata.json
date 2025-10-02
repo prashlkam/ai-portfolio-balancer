@@ -1,0 +1,5 @@
+{
+  "name": "AI Portfolio Balancer",
+  "description": "An intelligent web application that uses AI to analyze your stock portfolio, assess market movements, and provide actionable rebalancing recommendations to optimize your holdings.",
+  "requestFramePermissions": []
+}

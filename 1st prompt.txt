@@ -1,0 +1,21 @@
+No coding for now. Help me create a plan to build a portfolio balancer. This should be a web app - and should work as follows...
+
+User Registration / Record initial Portfolio
+ - User Registration using Name, email & mobile number OR Social Media Authentication
+ - Record initial Portfolio (one per broker) - stock name, stock code, purchase date, purchase price, quantity etc. (for each stock)
+ - Registered users - can edit their Portfolio at any time
+
+Portfolio Rebalancing - there is a button in the UI to rebalance the portfolio. On clicking this button - a series of AI-driven steps are executed as follows...
+ - if the time of execution is before market open / during 1st half of trade - do the following...
+   - get stocks in the news, top movers (both for price action and volumes)
+   - if stock is in the user's portfolio - assess potential impact
+   - if potential impact is negaive and >= 2%, then create an intra-day MIS Sell order to offset the loss.
+   - square-off the open sell position - when the stock starts to rebound from the day's low
+ - if the time of execution is during 2nd half of trade - do the following...
+   - get stocks in the news, top movers (both for price action and volumes)
+   - if stock is in the user's portfolio - assess potential impact
+   - if potential impact is negaive and >= 2%, then create a BTST Sell order to offset the loss.
+   - place a square-off GTT buy order for the open sell position - keeping a profit margin of 5%
+ - there can be multiple portfolios for each user - one for each broker
+ - must show daily, weekly, monthly & yearly gain in value of net worth of portfolio at any time
+ - users must have option to download the portfolios as well as periodic portfolio value addition reports (as mentioned above)
